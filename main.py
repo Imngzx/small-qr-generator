@@ -1,4 +1,5 @@
 import os
+
 import qrcode
 
 # 1. 提示用户在终端输入想要转换的链接
